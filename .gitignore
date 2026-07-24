@@ -1,0 +1,26 @@
+# Compiled executable
+finger_gate
+
+# C build files
+*.o
+*.obj
+*.out
+*.elf
+*.bin
+
+# Runtime data
+logs/
+*.log
+users.txt
+
+# Debug files
+core
+core.*
+
+# Editors
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
